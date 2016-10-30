@@ -8,3 +8,6 @@ Bienvenue
 * Installation de Symfony
 * Installation de Bootstrap
 * Installation de vendors tels que FosUserBundle et FosJsRouting
+* Mise en place de l'architecture du projet
+Début : Samedi 29 Octobre
+Fin estimé : Dimanche 13 Novembre
