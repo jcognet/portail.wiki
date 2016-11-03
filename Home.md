@@ -10,4 +10,13 @@ Bienvenue
 * Installation de vendors tels que FosUserBundle et FosJsRouting
 * Mise en place de l'architecture du projet
 Début : Samedi 29 Octobre
-Fin estimé : Dimanche 13 Novembre
+Fin estimé : Jeudi 03 Novembre
+
+
+# Run 2 : Création des entités (Version 0.2)
+* Mise en place du modèle objet
+* Mise en place des fixtures
+* Système de news (mettre les données en fixture)
+* Alimentation par le webservice & enregistrement de la donnée de référence
+Début : Vendredi 04 Novembre
+Fin estimé : Dimanche 27 Novembre
