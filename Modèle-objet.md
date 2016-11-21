@@ -1,6 +1,7 @@
 # Devise
 
 * Label : Nom de la devise
+* Symbole : Symbole de la devise
 * Code devise : Le code international de la devise
 * Code devise webservice :  Le code utilisé par le webservice
 * Cours de la journée : Cours de la monnaie par rapport à l’euro pour la journée courante
