@@ -1,5 +1,3 @@
-Bienvenue
-
 # Run 3 : Création des entités (Version 0.3)
 
 * Affichage des données
