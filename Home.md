@@ -1,4 +1,4 @@
-# Run 4 : Mise en production (Version 1.0)
+# [Run 4](https://github.com/jcognet/changesous/projects/4): Mise en production (Version 1.0)
 
 * Gestion de l'hébergement avec différentes branches de git (dev & master)
 * Script de mise en production
@@ -14,7 +14,7 @@ Fin réel : Dimanche 20 Novembre
 
 
 
-# Run 3 : Création des entités (Version 0.3)
+# [Run 3](https://github.com/jcognet/changesous/projects/3) : Création des entités (Version 0.3)
 
 * Affichage des données
 * Enregistrement des préférences en base
@@ -27,7 +27,7 @@ Fin estimé : Dimanche 11 Décembre
 
 Fin réel : Dimanche 20 Novembre
 
-# Run 2 : Création des entités (Version 0.2)
+# [Run 2](https://github.com/jcognet/changesous/projects/2) : Création des entités (Version 0.2)
 * Mise en place du modèle objet
 * Mise en place des fixtures
 * Système de news
@@ -40,7 +40,7 @@ Fin estimé : Dimanche 27 Novembre
 Fin réel : Mardi 8 Novembre
 
 
-# Run 1 : Configuration technique (Version 0.1)
+# [Run 1](https://github.com/jcognet/changesous/projects/1) : Configuration technique (Version 0.1)
 * Création compte github & configuration
 * Mise en place de la page Wiki
 * Mise en place des runs
