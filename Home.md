@@ -1,13 +1,31 @@
+# Run 4 : Mise en production (Version 1.0)
+
+* Gestion de l'hébergement avec différentes branches de git (dev & master)
+* Script de mise en production
+* Suivi des batchs
+* Test de non régression
+
+
+Début : Mercredi 9 Novembre
+
+Fin estimé : Dimanche 11 Décembre
+
+Fin réel : Dimanche 20 Novembre
+
+
+
 # Run 3 : Création des entités (Version 0.3)
 
 * Affichage des données
 * Enregistrement des préférences en base
-* Test sous PHPUnit ou Behat ?
+* Gestion des alertes
 
 
-Début : 9 Novembre
+Début : Mercredi 9 Novembre
 
 Fin estimé : Dimanche 11 Décembre
+
+Fin réel : Dimanche 20 Novembre
 
 # Run 2 : Création des entités (Version 0.2)
 * Mise en place du modèle objet
