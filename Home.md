@@ -1,4 +1,16 @@
-# [Run 4](https://github.com/jcognet/changesous/projects/4): Mise en production (Version 1.0)
+# [Run 5](https://github.com/jcognet/changesous/projects/5): Test de non régression(Version 1.0)
+
+* Test sous PHPUnit
+* Test sous Behat (?)
+
+
+Début : Lundi 21 Novembre
+
+Fin estimé : Dimanche 11 Décembre
+
+Fin réel : Dimanche 4 Décembre
+
+# [Run 4](https://github.com/jcognet/changesous/projects/4): Mise en production (Version 0.4)
 
 * Gestion de l'hébergement avec différentes branches de git (dev & master)
 * Script de mise en production
@@ -6,11 +18,11 @@
 * Test de non régression
 
 
-Début : Mercredi 9 Novembre
+Début : Lundi 21 Novembre
 
 Fin estimé : Dimanche 11 Décembre
 
-Fin réel : -
+Fin réel : Dimanche 4 Décembre
 
 
 
