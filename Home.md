@@ -14,11 +14,12 @@ Fin réel : -
 
 
 
-# [Run 3](https://github.com/jcognet/changesous/projects/3) : Création des entités (Version 0.3)
+# [Run 3](https://github.com/jcognet/changesous/projects/3) : Visuel des données (Version 0.3)
 
 * Affichage des données
 * Enregistrement des préférences en base
-* Gestion des alertes
+* Système d’alerte
+
 
 
 Début : Mercredi 9 Novembre
